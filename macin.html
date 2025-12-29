@@ -1,0 +1,1415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python to Machine Learning - 90 Day Complete Roadmap</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        @page {
+            size: A4;
+            margin: 20mm;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #2c3e50;
+            background: #ffffff;
+            padding: 20px;
+            max-width: 210mm;
+            margin: 0 auto;
+        }
+
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            page-break-after: avoid;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .subtitle {
+            font-size: 1.2em;
+            opacity: 0.95;
+            margin-bottom: 20px;
+        }
+
+        /* Stats Grid */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .stat-box {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2em;
+            font-weight: bold;
+        }
+
+        .stat-label {
+            font-size: 0.9em;
+            opacity: 0.9;
+        }
+
+        /* Content Styles */
+        h2 {
+            color: #2c3e50;
+            font-size: 1.8em;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            padding: 10px;
+            background: linear-gradient(to right, #667eea, #764ba2);
+            color: white;
+            border-radius: 8px;
+            page-break-after: avoid;
+        }
+
+        h3 {
+            color: #34495e;
+            font-size: 1.4em;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            border-left: 4px solid #667eea;
+            padding-left: 10px;
+            page-break-after: avoid;
+        }
+
+        h4 {
+            color: #7f8c8d;
+            font-size: 1.1em;
+            margin-top: 15px;
+            margin-bottom: 8px;
+        }
+
+        /* Month Sections */
+        .month-section {
+            background: #f8f9fa;
+            border: 2px solid #e9ecef;
+            border-radius: 12px;
+            padding: 25px;
+            margin: 30px 0;
+            page-break-inside: avoid;
+        }
+
+        .month-header {
+            background: linear-gradient(135deg, #a8e6cf 0%, #81d4fa 100%);
+            color: #2c3e50;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            font-size: 1.5em;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        /* Week Cards */
+        .week-card {
+            background: white;
+            border: 1px solid #dee2e6;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 15px 0;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            page-break-inside: avoid;
+        }
+
+        .week-title {
+            background: #667eea;
+            color: white;
+            padding: 10px;
+            border-radius: 6px;
+            margin-bottom: 15px;
+            font-size: 1.2em;
+        }
+
+        /* Day Sections */
+        .day-section {
+            background: #ffffff;
+            border-left: 3px solid #667eea;
+            padding: 15px;
+            margin: 10px 0;
+            page-break-inside: avoid;
+        }
+
+        .day-header {
+            color: #667eea;
+            font-weight: bold;
+            font-size: 1.1em;
+            margin-bottom: 10px;
+        }
+
+        /* Code Blocks */
+        .code-block {
+            background: #2c3e50;
+            color: #ecf0f1;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 10px 0;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 0.9em;
+            overflow-x: auto;
+            page-break-inside: avoid;
+        }
+
+        .code-comment {
+            color: #95a5a6;
+            font-style: italic;
+        }
+
+        .code-keyword {
+            color: #3498db;
+            font-weight: bold;
+        }
+
+        .code-string {
+            color: #2ecc71;
+        }
+
+        .code-function {
+            color: #e74c3c;
+        }
+
+        /* Lists */
+        ul, ol {
+            margin: 10px 0 10px 30px;
+        }
+
+        li {
+            margin: 5px 0;
+            line-height: 1.8;
+        }
+
+        /* Tables */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            page-break-inside: avoid;
+        }
+
+        th {
+            background: #667eea;
+            color: white;
+            padding: 12px;
+            text-align: left;
+            font-weight: bold;
+        }
+
+        td {
+            padding: 10px;
+            border-bottom: 1px solid #dee2e6;
+        }
+
+        tr:nth-child(even) {
+            background: #f8f9fa;
+        }
+
+        /* Resource Links */
+        .resource-box {
+            background: #e8f4fd;
+            border: 1px solid #bee5eb;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 15px 0;
+            page-break-inside: avoid;
+        }
+
+        .resource-title {
+            color: #0c5460;
+            font-weight: bold;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+        .resource-link {
+            color: #007bff;
+            text-decoration: none;
+            display: block;
+            margin: 5px 0;
+            padding: 5px;
+            border-left: 3px solid #007bff;
+            padding-left: 10px;
+        }
+
+        /* Important Notes */
+        .important-note {
+            background: #fff3cd;
+            border: 1px solid #ffeeba;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 15px 0;
+            page-break-inside: avoid;
+        }
+
+        .important-note::before {
+            content: "⚠️ ";
+            font-size: 1.2em;
+        }
+
+        /* Success Box */
+        .success-box {
+            background: #d4edda;
+            border: 1px solid #c3e6cb;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 15px 0;
+            page-break-inside: avoid;
+        }
+
+        .success-box::before {
+            content: "✅ ";
+            font-size: 1.2em;
+        }
+
+        /* Project Cards */
+        .project-card {
+            background: white;
+            border: 2px solid #667eea;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+            page-break-inside: avoid;
+        }
+
+        .project-title {
+            color: #667eea;
+            font-size: 1.3em;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .project-difficulty {
+            display: inline-block;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 0.9em;
+            margin-bottom: 10px;
+        }
+
+        .difficulty-beginner {
+            background: #2ecc71;
+            color: white;
+        }
+
+        .difficulty-intermediate {
+            background: #f39c12;
+            color: white;
+        }
+
+        .difficulty-advanced {
+            background: #e74c3c;
+            color: white;
+        }
+
+        /* Checklist */
+        .checklist {
+            background: #f8f9fa;
+            border: 1px solid #dee2e6;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 15px 0;
+            page-break-inside: avoid;
+        }
+
+        .checklist-item {
+            display: flex;
+            align-items: center;
+            margin: 8px 0;
+        }
+
+        .checkbox {
+            width: 20px;
+            height: 20px;
+            border: 2px solid #667eea;
+            border-radius: 3px;
+            margin-right: 10px;
+            display: inline-block;
+        }
+
+        /* Roadmap Timeline */
+        .timeline {
+            margin: 20px 0;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            page-break-inside: avoid;
+        }
+
+        .timeline-item {
+            display: flex;
+            margin: 15px 0;
+            align-items: center;
+        }
+
+        .timeline-marker {
+            width: 40px;
+            height: 40px;
+            background: #667eea;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-right: 15px;
+        }
+
+        .timeline-content {
+            flex: 1;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 20px;
+            border-top: 2px solid #dee2e6;
+            color: #6c757d;
+        }
+
+        /* Print Styles */
+        @media print {
+            body {
+                margin: 0;
+                padding: 0;
+            }
+
+            .header {
+                background: #667eea !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+
+            .no-print {
+                display: none;
+            }
+
+            .page-break {
+                page-break-after: always;
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            .code-block {
+                font-size: 0.8em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Cover Page -->
+    <div class="header">
+        <h1>🤖 Python to Machine Learning</h1>
+        <div class="subtitle">Complete 90-Day Roadmap: Zero to Job Ready</div>
+        <div class="stats-grid">
+            <div class="stat-box">
+                <div class="stat-number">90</div>
+                <div class="stat-label">Days</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">12</div>
+                <div class="stat-label">Weeks</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">50+</div>
+                <div class="stat-label">Projects</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">100%</div>
+                <div class="stat-label">Practical</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Table of Contents -->
+    <div class="page-break">
+        <h2>📚 Table of Contents</h2>
+        <ol>
+            <li><strong>Month 1: Python Fundamentals</strong>
+                <ul>
+                    <li>Week 1-2: Python Basics</li>
+                    <li>Week 3: Advanced Python</li>
+                    <li>Week 4: Mathematics for ML</li>
+                </ul>
+            </li>
+            <li><strong>Month 2: Machine Learning Core</strong>
+                <ul>
+                    <li>Week 5-6: Data Science Libraries</li>
+                    <li>Week 7-8: ML Algorithms</li>
+                </ul>
+            </li>
+            <li><strong>Month 3: Advanced ML & Projects</strong>
+                <ul>
+                    <li>Week 9-10: Deep Learning</li>
+                    <li>Week 11-12: Real Projects</li>
+                </ul>
+            </li>
+            <li><strong>Resources & Job Preparation</strong></li>
+        </ol>
+    </div>
+
+    <!-- MONTH 1: Python Fundamentals -->
+    <div class="month-section page-break">
+        <div class="month-header">📅 MONTH 1: PYTHON FUNDAMENTALS</div>
+
+        <!-- Week 1-2: Python Basics -->
+        <div class="week-card">
+            <div class="week-title">Week 1-2: Python Basics</div>
+
+            <div class="day-section">
+                <div class="day-header">📅 Day 1-3: Python Setup & Basics</div>
+                
+                <h4>Learning Objectives:</h4>
+                <ul>
+                    <li>Install Python 3.9+ and IDE (VS Code/PyCharm)</li>
+                    <li>Understand variables and data types</li>
+                    <li>Master input/output operations</li>
+                </ul>
+
+                <div class="code-block">
+<span class="code-comment"># Your First Python Program</span>
+<span class="code-keyword">import</span> sys
+
+<span class="code-comment"># Variables and Data Types</span>
+name = <span class="code-string">"John Doe"</span>  <span class="code-comment"># String</span>
+age = 25            <span class="code-comment"># Integer</span>
+height = 5.9        <span class="code-comment"># Float</span>
+is_student = <span class="code-keyword">True</span>   <span class="code-comment"># Boolean</span>
+
+<span class="code-comment"># Input/Output</span>
+user_name = <span class="code-function">input</span>(<span class="code-string">"Enter your name: "</span>)
+<span class="code-function">print</span>(f<span class="code-string">"Hello, {user_name}!"</span>)
+
+<span class="code-comment"># Type Conversion</span>
+age_str = <span class="code-string">"25"</span>
+age_int = <span class="code-function">int</span>(age_str)
+                </div>
+
+                <div class="important-note">
+                    <strong>Important:</strong> Python uses indentation for code blocks. Always use 4 spaces or a tab consistently.
+                </div>
+            </div>
+
+            <div class="day-section">
+                <div class="day-header">📅 Day 4-7: Control Flow</div>
+                
+                <h4>Conditional Statements:</h4>
+                <div class="code-block">
+<span class="code-comment"># If-Elif-Else Structure</span>
+score = 85
+
+<span class="code-keyword">if</span> score >= 90:
+    grade = <span class="code-string">'A'</span>
+<span class="code-keyword">elif</span> score >= 80:
+    grade = <span class="code-string">'B'</span>
+<span class="code-keyword">elif</span> score >= 70:
+    grade = <span class="code-string">'C'</span>
+<span class="code-keyword">else</span>:
+    grade = <span class="code-string">'F'</span>
+
+<span class="code-function">print</span>(f<span class="code-string">"Your grade: {grade}"</span>)
+                </div>
+
+                <h4>Loops:</h4>
+                <div class="code-block">
+<span class="code-comment"># For Loop</span>
+<span class="code-keyword">for</span> i <span class="code-keyword">in</span> <span class="code-function">range</span>(5):
+    <span class="code-function">print</span>(f<span class="code-string">"Iteration {i}"</span>)
+
+<span class="code-comment"># While Loop</span>
+count = 0
+<span class="code-keyword">while</span> count < 5:
+    <span class="code-function">print</span>(f<span class="code-string">"Count: {count}"</span>)
+    count += 1
+
+<span class="code-comment"># List Comprehension (Pythonic way)</span>
+squares = [x**2 <span class="code-keyword">for</span> x <span class="code-keyword">in</span> <span class="code-function">range</span>(10)]
+even_squares = [x**2 <span class="code-keyword">for</span> x <span class="code-keyword">in</span> <span class="code-function">range</span>(10) <span class="code-keyword">if</span> x % 2 == 0]
+                </div>
+            </div>
+
+            <div class="day-section">
+                <div class="day-header">📅 Day 8-14: Data Structures</div>
+                
+                <h4>Essential Data Structures:</h4>
+                <div class="code-block">
+<span class="code-comment"># Lists (Mutable, Ordered)</span>
+numbers = [1, 2, 3, 4, 5]
+numbers.append(6)           <span class="code-comment"># Add to end</span>
+numbers.insert(0, 0)         <span class="code-comment"># Insert at index</span>
+numbers.remove(3)            <span class="code-comment"># Remove value</span>
+sliced = numbers[1:4]        <span class="code-comment"># Slicing [start:end]</span>
+
+<span class="code-comment"># Dictionaries (Key-Value Pairs)</span>
+student = {
+    <span class="code-string">'name'</span>: <span class="code-string">'Alice'</span>,
+    <span class="code-string">'age'</span>: 22,
+    <span class="code-string">'grades'</span>: [85, 90, 78]
+}
+student[<span class="code-string">'email'</span>] = <span class="code-string">'alice@email.com'</span>  <span class="code-comment"># Add/Update</span>
+
+<span class="code-comment"># Sets (Unique, Unordered)</span>
+unique_nums = {1, 2, 3, 3, 4}  <span class="code-comment"># {1, 2, 3, 4}</span>
+set_a = {1, 2, 3}
+set_b = {3, 4, 5}
+union = set_a | set_b          <span class="code-comment"># {1, 2, 3, 4, 5}</span>
+intersection = set_a & set_b   <span class="code-comment"># {3}</span>
+
+<span class="code-comment"># Tuples (Immutable)</span>
+coordinates = (10, 20)
+x, y = coordinates              <span class="code-comment"># Unpacking</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Week 3: Advanced Python -->
+        <div class="week-card">
+            <div class="week-title">Week 3: Advanced Python</div>
+
+            <div class="day-section">
+                <div class="day-header">📅 Day 15-17: Functions & Lambda</div>
+                
+                <div class="code-block">
+<span class="code-comment"># Regular Functions</span>
+<span class="code-keyword">def</span> <span class="code-function">calculate_statistics</span>(numbers):
+    <span class="code-string">"""Calculate mean and standard deviation"""</span>
+    mean = <span class="code-function">sum</span>(numbers) / <span class="code-function">len</span>(numbers)
+    variance = <span class="code-function">sum</span>((x - mean)**2 <span class="code-keyword">for</span> x <span class="code-keyword">in</span> numbers) / <span class="code-function">len</span>(numbers)
+    std_dev = variance ** 0.5
+    <span class="code-keyword">return</span> mean, std_dev
+
+<span class="code-comment"># Lambda Functions</span>
+square = <span class="code-keyword">lambda</span> x: x**2
+add = <span class="code-keyword">lambda</span> x, y: x + y
+
+<span class="code-comment"># Map, Filter, Reduce</span>
+numbers = [1, 2, 3, 4, 5]
+squared = <span class="code-function">list</span>(<span class="code-function">map</span>(<span class="code-keyword">lambda</span> x: x**2, numbers))
+evens = <span class="code-function">list</span>(<span class="code-function">filter</span>(<span class="code-keyword">lambda</span> x: x % 2 == 0, numbers))
+
+<span class="code-keyword">from</span> functools <span class="code-keyword">import</span> reduce
+product = <span class="code-function">reduce</span>(<span class="code-keyword">lambda</span> x, y: x * y, numbers)
+                </div>
+            </div>
+
+            <div class="day-section">
+                <div class="day-header">📅 Day 18-21: Object-Oriented Programming</div>
+                
+                <div class="code-block">
+<span class="code-keyword">class</span> <span class="code-function">DataProcessor</span>:
+    <span class="code-string">"""Class for processing ML data"""</span>
+    
+    <span class="code-keyword">def</span> <span class="code-function">__init__</span>(self, data):
+        self.data = data
+        self.cleaned = <span class="code-keyword">False</span>
+    
+    <span class="code-keyword">def</span> <span class="code-function">clean_data</span>(self):
+        <span class="code-string">"""Remove null values and outliers"""</span>
+        self.data = [x <span class="code-keyword">for</span> x <span class="code-keyword">in</span> self.data <span class="code-keyword">if</span> x <span class="code-keyword">is not None</span>]
+        self.cleaned = <span class="code-keyword">True</span>
+        <span class="code-keyword">return</span> self.data
+    
+    <span class="code-keyword">def</span> <span class="code-function">normalize</span>(self):
+        <span class="code-string">"""Normalize data to 0-1 range"""</span>
+        <span class="code-keyword">if not</span> self.cleaned:
+            self.clean_data()
+        
+        min_val = <span class="code-function">min</span>(self.data)
+        max_val = <span class="code-function">max</span>(self.data)
+        range_val = max_val - min_val
+        
+        <span class="code-keyword">if</span> range_val == 0:
+            <span class="code-keyword">return</span> [0.5] * <span class="code-function">len</span>(self.data)
+        
+        <span class="code-keyword">return</span> [(x - min_val) / range_val <span class="code-keyword">for</span> x <span class="code-keyword">in</span> self.data]
+
+<span class="code-comment"># Usage</span>
+processor = DataProcessor([1, 2, <span class="code-keyword">None</span>, 4, 5, 10])
+cleaned = processor.clean_data()
+normalized = processor.normalize()
+                </div>
+            </div>
+        </div>
+
+        <!-- Week 4: Mathematics for ML -->
+        <div class="week-card">
+            <div class="week-title">Week 4: Mathematics for ML</div>
+
+            <div class="day-section">
+                <div class="day-header">📅 Day 22-24: Statistics Basics</div>
+                
+                <div class="code-block">
+<span class="code-keyword">import</span> statistics
+<span class="code-keyword">import</span> math
+
+data = [23, 45, 67, 89, 12, 34, 56, 78, 90, 21]
+
+<span class="code-comment"># Central Tendency</span>
+mean = statistics.mean(data)
+median = statistics.median(data)
+mode = statistics.mode([1, 1, 2, 3, 3, 3, 4])
+
+<span class="code-comment"># Spread Measures</span>
+std_dev = statistics.stdev(data)
+variance = statistics.variance(data)
+data_range = <span class="code-function">max</span>(data) - <span class="code-function">min</span>(data)
+
+<span class="code-comment"># Percentiles</span>
+data_sorted = <span class="code-function">sorted</span>(data)
+q1_index = <span class="code-function">int</span>(<span class="code-function">len</span>(data_sorted) * 0.25)
+q3_index = <span class="code-function">int</span>(<span class="code-function">len</span>(data_sorted) * 0.75)
+q1 = data_sorted[q1_index]
+q3 = data_sorted[q3_index]
+iqr = q3 - q1
+
+<span class="code-function">print</span>(f<span class="code-string">"""
+Statistics Summary:
+Mean: {mean:.2f}
+Median: {median:.2f}
+Std Dev: {std_dev:.2f}
+IQR: {iqr:.2f}
+"""</span>)
+                </div>
+            </div>
+
+            <div class="day-section">
+                <div class="day-header">📅 Day 25-28: Linear Algebra Concepts</div>
+                
+                <div class="code-block">
+<span class="code-keyword">import</span> numpy <span class="code-keyword">as</span> np
+
+<span class="code-comment"># Vectors (1D Arrays)</span>
+vector_a = np.array([1, 2, 3])
+vector_b = np.array([4, 5, 6])
+
+<span class="code-comment"># Vector Operations</span>
+dot_product = np.dot(vector_a, vector_b)
+cross_product = np.cross(vector_a, vector_b)
+magnitude = np.linalg.norm(vector_a)
+
+<span class="code-comment"># Matrices (2D Arrays)</span>
+matrix_a = np.array([[1, 2], [3, 4]])
+matrix_b = np.array([[5, 6], [7, 8]])
+
+<span class="code-comment"># Matrix Operations</span>
+matrix_add = matrix_a + matrix_b
+matrix_multiply = np.matmul(matrix_a, matrix_b)
+matrix_transpose = matrix_a.T
+matrix_inverse = np.linalg.inv(matrix_a)
+determinant = np.linalg.det(matrix_a)
+
+<span class="code-comment"># Eigenvalues and Eigenvectors (Important for PCA)</span>
+eigenvalues, eigenvectors = np.linalg.eig(matrix_a)
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MONTH 2: Machine Learning Core -->
+    <div class="month-section page-break">
+        <div class="month-header">📅 MONTH 2: MACHINE LEARNING CORE</div>
+
+        <!-- Week 5-6: Data Science Libraries -->
+        <div class="week-card">
+            <div class="week-title">Week 5-6: Data Science Libraries</div>
+
+            <div class="day-section">
+                <div class="day-header">📅 Day 29-35: NumPy Mastery</div>
+                
+                <div class="code-block">
+<span class="code-keyword">import</span> numpy <span class="code-keyword">as</span> np
+
+<span class="code-comment"># Array Creation Methods</span>
+arr_zeros = np.zeros((3, 3))           <span class="code-comment"># 3x3 matrix of zeros</span>
+arr_ones = np.ones((2, 4))             <span class="code-comment"># 2x4 matrix of ones</span>
+arr_range = np.arange(0, 10, 2)        <span class="code-comment"># [0, 2, 4, 6, 8]</span>
+arr_linspace = np.linspace(0, 1, 5)    <span class="code-comment"># 5 evenly spaced points</span>
+arr_random = np.random.random((3, 3))  <span class="code-comment"># Random values 0-1</span>
+
+<span class="code-comment"># Array Operations</span>
+arr = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]])
+
+<span class="code-comment"># Broadcasting (Very Important!)</span>
+arr_scaled = arr * 2                   <span class="code-comment"># Multiply all by 2</span>
+arr_shifted = arr + 10                 <span class="code-comment"># Add 10 to all</span>
+
+<span class="code-comment"># Aggregations</span>
+total_sum = arr.sum()
+col_sum = arr.sum(axis=0)              <span class="code-comment"># Sum each column</span>
+row_mean = arr.mean(axis=1)            <span class="code-comment"># Mean of each row</span>
+
+<span class="code-comment"># Reshaping (Critical for ML)</span>
+reshaped = arr.reshape(9, 1)           <span class="code-comment"># 9x1 vector</span>
+flattened = arr.flatten()              <span class="code-comment"># 1D array</span>
+raveled = arr.ravel()                  <span class="code-comment"># 1D view</span>
+                </div>
+            </div>
+
+            <div class="day-section">
+                <div class="day-header">📅 Day 36-42: Pandas for Data Manipulation</div>
+                
+                <div class="code-block">
+<span class="code-keyword">import</span> pandas <span class="code-keyword">as</span> pd
+<span class="code-keyword">import</span> numpy <span class="code-keyword">as</span> np
+
+<span class="code-comment"># Creating DataFrames</span>
+df = pd.DataFrame({
+    <span class="code-string">'Name'</span>: [<span class="code-string">'Alice'</span>, <span class="code-string">'Bob'</span>, <span class="code-string">'Charlie'</span>, <span class="code-string">'David'</span>],
+    <span class="code-string">'Age'</span>: [25, 30, 35, 28],
+    <span class="code-string">'Salary'</span>: [50000, 60000, 75000, 55000],
+    <span class="code-string">'Department'</span>: [<span class="code-string">'IT'</span>, <span class="code-string">'HR'</span>, <span class="code-string">'IT'</span>, <span class="code-string">'Finance'</span>]
+})
+
+<span class="code-comment"># Data Exploration</span>
+df.head()                               <span class="code-comment"># First 5 rows</span>
+df.info()                               <span class="code-comment"># Data types & null info</span>
+df.describe()                           <span class="code-comment"># Statistical summary</span>
+df.shape                                <span class="code-comment"># (rows, columns)</span>
+
+<span class="code-comment"># Data Selection</span>
+df[<span class="code-string">'Name'</span>]                           <span class="code-comment"># Single column</span>
+df[[<span class="code-string">'Name'</span>, <span class="code-string">'Salary'</span>]]              <span class="code-comment"># Multiple columns</span>
+df.loc[0]                               <span class="code-comment"># Row by index</span>
+df.iloc[0:2, 1:3]                       <span class="code-comment"># Slice rows & columns</span>
+
+<span class="code-comment"># Data Filtering</span>
+high_salary = df[df[<span class="code-string">'Salary'</span>] > 55000]
+it_employees = df[df[<span class="code-string">'Department'</span>] == <span class="code-string">'IT'</span>]
+complex_filter = df[(df[<span class="code-string">'Age'</span>] > 25) & (df[<span class="code-string">'Salary'</span>] < 70000)]
+
+<span class="code-comment"># Data Cleaning</span>
+df.dropna()                             <span class="code-comment"># Drop rows with NaN</span>
+df.fillna(df.mean())                    <span class="code-comment"># Fill NaN with mean</span>
+df.drop_duplicates()                    <span class="code-comment"># Remove duplicates</span>
+
+<span class="code-comment"># Grouping & Aggregation</span>
+dept_avg = df.groupby(<span class="code-string">'Department'</span>)[<span class="code-string">'Salary'</span>].mean()
+pivot = df.pivot_table(values=<span class="code-string">'Salary'</span>, 
+                       index=<span class="code-string">'Department'</span>, 
+                       aggfunc=<span class="code-string">'mean'</span>)
+                </div>
+            </div>
+        </div>
+
+        <!-- Week 7-8: ML Algorithms -->
+        <div class="week-card">
+            <div class="week-title">Week 7-8: Machine Learning Algorithms</div>
+
+            <div class="day-section">
+                <div class="day-header">📅 Day 43-49: Supervised Learning - Regression</div>
+                
+                <div class="code-block">
+<span class="code-keyword">from</span> sklearn.model_selection <span class="code-keyword">import</span> train_test_split
+<span class="code-keyword">from</span> sklearn.preprocessing <span class="code-keyword">import</span> StandardScaler
+<span class="code-keyword">from</span> sklearn.linear_model <span class="code-keyword">import</span> LinearRegression, Ridge, Lasso
+<span class="code-keyword">from</span> sklearn.metrics <span class="code-keyword">import</span> mean_squared_error, r2_score, mean_absolute_error
+<span class="code-keyword">import</span> numpy <span class="code-keyword">as</span> np
+<span class="code-keyword">import</span> matplotlib.pyplot <span class="code-keyword">as</span> plt
+
+<span class="code-comment"># Generate sample data</span>
+np.random.seed(42)
+X = np.random.rand(100, 3) * 10        <span class="code-comment"># 100 samples, 3 features</span>
+y = 2*X[:, 0] + 3*X[:, 1] - X[:, 2] + np.random.randn(100)*2
+
+<span class="code-comment"># Train-Test Split (80-20 rule)</span>
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, test_size=0.2, random_state=42
+)
+
+<span class="code-comment"># Feature Scaling (Important!)</span>
+scaler = StandardScaler()
+X_train_scaled = scaler.fit_transform(X_train)
+X_test_scaled = scaler.transform(X_test)
+
+<span class="code-comment"># 1. Linear Regression</span>
+lr_model = LinearRegression()
+lr_model.fit(X_train_scaled, y_train)
+y_pred_lr = lr_model.predict(X_test_scaled)
+
+<span class="code-comment"># 2. Ridge Regression (L2 Regularization)</span>
+ridge_model = Ridge(alpha=1.0)
+ridge_model.fit(X_train_scaled, y_train)
+y_pred_ridge = ridge_model.predict(X_test_scaled)
+
+<span class="code-comment"># 3. Lasso Regression (L1 Regularization)</span>
+lasso_model = Lasso(alpha=0.1)
+lasso_model.fit(X_train_scaled, y_train)
+y_pred_lasso = lasso_model.predict(X_test_scaled)
+
+<span class="code-comment"># Evaluation Metrics</span>
+models = {<span class="code-string">'Linear'</span>: y_pred_lr, <span class="code-string">'Ridge'</span>: y_pred_ridge, <span class="code-string">'Lasso'</span>: y_pred_lasso}
+<span class="code-keyword">for</span> name, y_pred <span class="code-keyword">in</span> models.items():
+    mse = mean_squared_error(y_test, y_pred)
+    rmse = np.sqrt(mse)
+    mae = mean_absolute_error(y_test, y_pred)
+    r2 = r2_score(y_test, y_pred)
+    <span class="code-function">print</span>(f<span class="code-string">"{name} - RMSE: {rmse:.2f}, R²: {r2:.2f}"</span>)
+                </div>
+            </div>
+
+            <div class="day-section">
+                <div class="day-header">📅 Day 50-56: Supervised Learning - Classification</div>
+                
+                <div class="code-block">
+<span class="code-keyword">from</span> sklearn.datasets <span class="code-keyword">import</span> load_iris, make_classification
+<span class="code-keyword">from</span> sklearn.linear_model <span class="code-keyword">import</span> LogisticRegression
+<span class="code-keyword">from</span> sklearn.tree <span class="code-keyword">import</span> DecisionTreeClassifier
+<span class="code-keyword">from</span> sklearn.ensemble <span class="code-keyword">import</span> RandomForestClassifier, GradientBoostingClassifier
+<span class="code-keyword">from</span> sklearn.svm <span class="code-keyword">import</span> SVC
+<span class="code-keyword">from</span> sklearn.metrics <span class="code-keyword">import</span> (accuracy_score, precision_score, 
+                                recall_score, f1_score, confusion_matrix)
+
+<span class="code-comment"># Load dataset</span>
+iris = load_iris()
+X, y = iris.data, iris.target
+
+<span class="code-comment"># Split data</span>
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, test_size=0.3, random_state=42, stratify=y
+)
+
+<span class="code-comment"># Scale features</span>
+scaler = StandardScaler()
+X_train_scaled = scaler.fit_transform(X_train)
+X_test_scaled = scaler.transform(X_test)
+
+<span class="code-comment"># Initialize models</span>
+models = {
+    <span class="code-string">'Logistic Regression'</span>: LogisticRegression(max_iter=1000),
+    <span class="code-string">'Decision Tree'</span>: DecisionTreeClassifier(max_depth=3),
+    <span class="code-string">'Random Forest'</span>: RandomForestClassifier(n_estimators=100),
+    <span class="code-string">'SVM'</span>: SVC(kernel=<span class="code-string">'rbf'</span>),
+    <span class="code-string">'Gradient Boosting'</span>: GradientBoostingClassifier(n_estimators=100)
+}
+
+<span class="code-comment"># Train and evaluate models</span>
+results = {}
+<span class="code-keyword">for</span> name, model <span class="code-keyword">in</span> models.items():
+    <span class="code-comment"># Train</span>
+    model.fit(X_train_scaled, y_train)
+    
+    <span class="code-comment"># Predict</span>
+    y_pred = model.predict(X_test_scaled)
+    
+    <span class="code-comment"># Evaluate</span>
+    accuracy = accuracy_score(y_test, y_pred)
+    precision = precision_score(y_test, y_pred, average=<span class="code-string">'weighted'</span>)
+    recall = recall_score(y_test, y_pred, average=<span class="code-string">'weighted'</span>)
+    f1 = f1_score(y_test, y_pred, average=<span class="code-string">'weighted'</span>)
+    
+    results[name] = {
+        <span class="code-string">'Accuracy'</span>: accuracy,
+        <span class="code-string">'Precision'</span>: precision,
+        <span class="code-string">'Recall'</span>: recall,
+        <span class="code-string">'F1-Score'</span>: f1
+    }
+    
+    <span class="code-function">print</span>(f<span class="code-string">"{name}: Acc={accuracy:.3f}, F1={f1:.3f}"</span>)
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MONTH 3: Advanced ML & Projects -->
+    <div class="month-section page-break">
+        <div class="month-header">📅 MONTH 3: ADVANCED ML & PROJECTS</div>
+
+        <!-- Week 9-10: Deep Learning -->
+        <div class="week-card">
+            <div class="week-title">Week 9-10: Deep Learning Introduction</div>
+
+            <div class="day-section">
+                <div class="day-header">📅 Day 57-63: Neural Networks with TensorFlow/Keras</div>
+                
+                <div class="code-block">
+<span class="code-keyword">import</span> tensorflow <span class="code-keyword">as</span> tf
+<span class="code-keyword">from</span> tensorflow <span class="code-keyword">import</span> keras
+<span class="code-keyword">from</span> tensorflow.keras <span class="code-keyword">import</span> layers
+<span class="code-keyword">import</span> numpy <span class="code-keyword">as</span> np
+
+<span class="code-comment"># 1. SIMPLE NEURAL NETWORK</span>
+<span class="code-keyword">from</span> sklearn.datasets <span class="code-keyword">import</span> make_classification
+
+<span class="code-comment"># Generate data</span>
+X, y = make_classification(n_samples=1000, n_features=20, 
+                          n_informative=15, n_classes=2, 
+                          random_state=42)
+
+<span class="code-comment"># Split data</span>
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, test_size=0.2, random_state=42
+)
+
+<span class="code-comment"># Build Neural Network</span>
+model = keras.Sequential([
+    layers.Dense(64, activation=<span class="code-string">'relu'</span>, input_shape=(20,)),
+    layers.Dropout(0.3),
+    layers.Dense(32, activation=<span class="code-string">'relu'</span>),
+    layers.Dropout(0.3),
+    layers.Dense(16, activation=<span class="code-string">'relu'</span>),
+    layers.Dense(1, activation=<span class="code-string">'sigmoid'</span>)
+])
+
+<span class="code-comment"># Compile model</span>
+model.compile(
+    optimizer=<span class="code-string">'adam'</span>,
+    loss=<span class="code-string">'binary_crossentropy'</span>,
+    metrics=[<span class="code-string">'accuracy'</span>]
+)
+
+<span class="code-comment"># Train model with callbacks</span>
+early_stopping = keras.callbacks.EarlyStopping(
+    monitor=<span class="code-string">'val_loss'</span>, 
+    patience=10,
+    restore_best_weights=<span class="code-keyword">True</span>
+)
+
+history = model.fit(
+    X_train, y_train,
+    epochs=100,
+    batch_size=32,
+    validation_split=0.2,
+    callbacks=[early_stopping],
+    verbose=1
+)
+
+<span class="code-comment"># Evaluate</span>
+test_loss, test_acc = model.evaluate(X_test, y_test)
+<span class="code-function">print</span>(f<span class="code-string">"Test Accuracy: {test_acc:.3f}"</span>)
+                </div>
+            </div>
+
+            <div class="day-section">
+                <div class="day-header">📅 Day 64-70: Convolutional Neural Networks (CNN)</div>
+                
+                <div class="code-block">
+<span class="code-comment"># CNN for Image Classification</span>
+<span class="code-keyword">from</span> tensorflow.keras.datasets <span class="code-keyword">import</span> mnist
+<span class="code-keyword">from</span> tensorflow.keras.utils <span class="code-keyword">import</span> to_categorical
+
+<span class="code-comment"># Load MNIST dataset</span>
+(X_train, y_train), (X_test, y_test) = mnist.load_data()
+
+<span class="code-comment"># Preprocess data</span>
+X_train = X_train.reshape(-1, 28, 28, 1).astype(<span class="code-string">'float32'</span>) / 255
+X_test = X_test.reshape(-1, 28, 28, 1).astype(<span class="code-string">'float32'</span>) / 255
+y_train = to_categorical(y_train, 10)
+y_test = to_categorical(y_test, 10)
+
+<span class="code-comment"># Build CNN Model</span>
+cnn_model = keras.Sequential([
+    <span class="code-comment"># Convolutional layers</span>
+    layers.Conv2D(32, (3, 3), activation=<span class="code-string">'relu'</span>, 
+                  input_shape=(28, 28, 1)),
+    layers.MaxPooling2D((2, 2)),
+    
+    layers.Conv2D(64, (3, 3), activation=<span class="code-string">'relu'</span>),
+    layers.MaxPooling2D((2, 2)),
+    
+    layers.Conv2D(64, (3, 3), activation=<span class="code-string">'relu'</span>),
+    
+    <span class="code-comment"># Dense layers</span>
+    layers.Flatten(),
+    layers.Dense(64, activation=<span class="code-string">'relu'</span>),
+    layers.Dropout(0.5),
+    layers.Dense(10, activation=<span class="code-string">'softmax'</span>)
+])
+
+<span class="code-comment"># Compile</span>
+cnn_model.compile(
+    optimizer=<span class="code-string">'adam'</span>,
+    loss=<span class="code-string">'categorical_crossentropy'</span>,
+    metrics=[<span class="code-string">'accuracy'</span>]
+)
+
+<span class="code-comment"># Train</span>
+cnn_model.fit(X_train, y_train, 
+              epochs=10, 
+              batch_size=128,
+              validation_split=0.1)
+                </div>
+            </div>
+        </div>
+
+        <!-- Week 11-12: Real Projects -->
+        <div class="week-card">
+            <div class="week-title">Week 11-12: Real-World Projects</div>
+
+            <!-- Project 1 -->
+            <div class="project-card">
+                <div class="project-title">Project 1: House Price Prediction</div>
+                <span class="project-difficulty difficulty-intermediate">Intermediate</span>
+                
+                <div class="code-block">
+<span class="code-comment"># Complete End-to-End ML Project</span>
+<span class="code-keyword">import</span> pandas <span class="code-keyword">as</span> pd
+<span class="code-keyword">import</span> numpy <span class="code-keyword">as</span> np
+<span class="code-keyword">from</span> sklearn.model_selection <span class="code-keyword">import</span> train_test_split, cross_val_score
+<span class="code-keyword">from</span> sklearn.preprocessing <span class="code-keyword">import</span> StandardScaler
+<span class="code-keyword">from</span> sklearn.ensemble <span class="code-keyword">import</span> RandomForestRegressor, GradientBoostingRegressor
+<span class="code-keyword">import</span> matplotlib.pyplot <span class="code-keyword">as</span> plt
+<span class="code-keyword">import</span> seaborn <span class="code-keyword">as</span> sns
+
+<span class="code-comment"># Load California Housing Dataset</span>
+<span class="code-keyword">from</span> sklearn.datasets <span class="code-keyword">import</span> fetch_california_housing
+housing = fetch_california_housing()
+X, y = housing.data, housing.target
+
+<span class="code-comment"># Create DataFrame</span>
+df = pd.DataFrame(X, columns=housing.feature_names)
+df[<span class="code-string">'Price'</span>] = y
+
+<span class="code-comment"># 1. EXPLORATORY DATA ANALYSIS</span>
+<span class="code-function">print</span>(<span class="code-string">"Dataset shape:"</span>, df.shape)
+<span class="code-function">print</span>(<span class="code-string">"\nMissing values:"</span>, df.isnull().sum().sum())
+
+<span class="code-comment"># 2. FEATURE ENGINEERING</span>
+df[<span class="code-string">'Rooms_per_House'</span>] = df[<span class="code-string">'AveRooms'</span>] / df[<span class="code-string">'HouseAge'</span>]
+df[<span class="code-string">'Bedrooms_ratio'</span>] = df[<span class="code-string">'AveBedrms'</span>] / df[<span class="code-string">'AveRooms'</span>]
+
+<span class="code-comment"># 3. DATA PREPARATION</span>
+X = df.drop(<span class="code-string">'Price'</span>, axis=1)
+y = df[<span class="code-string">'Price'</span>]
+
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, test_size=0.2, random_state=42
+)
+
+<span class="code-comment"># 4. MODEL TRAINING</span>
+scaler = StandardScaler()
+X_train_scaled = scaler.fit_transform(X_train)
+X_test_scaled = scaler.transform(X_test)
+
+<span class="code-comment"># Random Forest Model</span>
+rf_model = RandomForestRegressor(n_estimators=100, random_state=42)
+rf_model.fit(X_train_scaled, y_train)
+
+<span class="code-comment"># 5. EVALUATION</span>
+y_pred = rf_model.predict(X_test_scaled)
+rmse = np.sqrt(mean_squared_error(y_test, y_pred))
+r2 = r2_score(y_test, y_pred)
+
+<span class="code-function">print</span>(f<span class="code-string">"RMSE: {rmse:.3f}"</span>)
+<span class="code-function">print</span>(f<span class="code-string">"R² Score: {r2:.3f}"</span>)
+
+<span class="code-comment"># 6. FEATURE IMPORTANCE</span>
+importance = pd.DataFrame({
+    <span class="code-string">'Feature'</span>: X.columns,
+    <span class="code-string">'Importance'</span>: rf_model.feature_importances_
+}).sort_values(<span class="code-string">'Importance'</span>, ascending=<span class="code-keyword">False</span>)
+
+<span class="code-function">print</span>(<span class="code-string">"\nTop 5 Important Features:"</span>)
+<span class="code-function">print</span>(importance.head())
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card">
+                <div class="project-title">Project 2: Customer Churn Prediction</div>
+                <span class="project-difficulty difficulty-intermediate">Intermediate</span>
+                
+                <div class="code-block">
+<span class="code-comment"># Binary Classification Project</span>
+<span class="code-keyword">import</span> pandas <span class="code-keyword">as</span> pd
+<span class="code-keyword">import</span> numpy <span class="code-keyword">as</span> np
+<span class="code-keyword">from</span> sklearn.model_selection <span class="code-keyword">import</span> train_test_split
+<span class="code-keyword">from</span> sklearn.preprocessing <span class="code-keyword">import</span> LabelEncoder, StandardScaler
+<span class="code-keyword">from</span> sklearn.ensemble <span class="code-keyword">import</span> RandomForestClassifier
+<span class="code-keyword">from</span> sklearn.metrics <span class="code-keyword">import</span> classification_report, roc_auc_score
+
+<span class="code-comment"># Generate synthetic customer data</span>
+np.random.seed(42)
+n_customers = 1000
+
+data = {
+    <span class="code-string">'Age'</span>: np.random.randint(18, 70, n_customers),
+    <span class="code-string">'Tenure'</span>: np.random.randint(0, 72, n_customers),
+    <span class="code-string">'MonthlyCharges'</span>: np.random.uniform(20, 120, n_customers),
+    <span class="code-string">'TotalCharges'</span>: np.random.uniform(100, 8000, n_customers),
+    <span class="code-string">'Contract'</span>: np.random.choice([<span class="code-string">'Monthly'</span>, <span class="code-string">'Yearly'</span>], n_customers),
+    <span class="code-string">'Churn'</span>: np.random.choice([0, 1], n_customers, p=[0.7, 0.3])
+}
+
+df = pd.DataFrame(data)
+
+<span class="code-comment"># Encode categorical variables</span>
+le = LabelEncoder()
+df[<span class="code-string">'Contract_Encoded'</span>] = le.fit_transform(df[<span class="code-string">'Contract'</span>])
+
+<span class="code-comment"># Prepare features</span>
+X = df[[<span class="code-string">'Age'</span>, <span class="code-string">'Tenure'</span>, <span class="code-string">'MonthlyCharges'</span>, 
+        <span class="code-string">'TotalCharges'</span>, <span class="code-string">'Contract_Encoded'</span>]]
+y = df[<span class="code-string">'Churn'</span>]
+
+<span class="code-comment"># Split and scale</span>
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, test_size=0.2, random_state=42, stratify=y
+)
+
+scaler = StandardScaler()
+X_train_scaled = scaler.fit_transform(X_train)
+X_test_scaled = scaler.transform(X_test)
+
+<span class="code-comment"># Train model</span>
+model = RandomForestClassifier(n_estimators=100, random_state=42)
+model.fit(X_train_scaled, y_train)
+
+<span class="code-comment"># Predictions</span>
+y_pred = model.predict(X_test_scaled)
+y_pred_proba = model.predict_proba(X_test_scaled)[:, 1]
+
+<span class="code-comment"># Evaluation</span>
+<span class="code-function">print</span>(<span class="code-string">"Classification Report:"</span>)
+<span class="code-function">print</span>(classification_report(y_test, y_pred))
+<span class="code-function">print</span>(f<span class="code-string">"\nROC-AUC Score: {roc_auc_score(y_test, y_pred_proba):.3f}"</span>)
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Algorithm Comparison Table -->
+    <h2>📊 Machine Learning Algorithms Comparison</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Algorithm</th>
+                <th>Type</th>
+                <th>Use Cases</th>
+                <th>Pros</th>
+                <th>Cons</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Linear Regression</td>
+                <td>Regression</td>
+                <td>Price prediction, Sales forecasting</td>
+                <td>Simple, Fast, Interpretable</td>
+                <td>Assumes linearity</td>
+            </tr>
+            <tr>
+                <td>Logistic Regression</td>
+                <td>Classification</td>
+                <td>Binary outcomes, Probability estimation</td>
+                <td>Probabilistic, Fast</td>
+                <td>Linear boundaries only</td>
+            </tr>
+            <tr>
+                <td>Decision Trees</td>
+                <td>Both</td>
+                <td>Feature importance, Rule extraction</td>
+                <td>Visual, No scaling needed</td>
+                <td>Overfitting prone</td>
+            </tr>
+            <tr>
+                <td>Random Forest</td>
+                <td>Both</td>
+                <td>General purpose, Robust predictions</td>
+                <td>Accurate, Handles outliers</td>
+                <td>Black box, Slow</td>
+            </tr>
+            <tr>
+                <td>SVM</td>
+                <td>Both</td>
+                <td>High-dimensional data, Text classification</td>
+                <td>Effective in high dimensions</td>
+                <td>Memory intensive</td>
+            </tr>
+            <tr>
+                <td>Neural Networks</td>
+                <td>Both</td>
+                <td>Complex patterns, Image/Text/Audio</td>
+                <td>Very powerful, Flexible</td>
+                <td>Needs lots of data</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- Resources Section -->
+    <div class="resource-box">
+        <div class="resource-title">📚 Essential Learning Resources</div>
+        <div class="resource-link">📹 Coursera - Andrew Ng's Machine Learning Course</div>
+        <div class="resource-link">📖 "Hands-On Machine Learning" by Aurélien Géron</div>
+        <div class="resource-link">💻 Kaggle Learn - Interactive Tutorials</div>
+        <div class="resource-link">🎓 Fast.ai - Practical Deep Learning</div>
+        <div class="resource-link">📊 Google Colab - Free GPU for Training</div>
+    </div>
+
+    <!-- Daily Schedule -->
+    <h2>📅 Recommended Daily Schedule</h2>
+    <div class="timeline">
+        <div class="timeline-item">
+            <div class="timeline-marker">🌅</div>
+            <div class="timeline-content">
+                <strong>Morning (2 hours):</strong> Theory & Concepts - Watch videos, read documentation
+            </div>
+        </div>
+        <div class="timeline-item">
+            <div class="timeline-marker">☀️</div>
+            <div class="timeline-content">
+                <strong>Afternoon (3 hours):</strong> Hands-on Coding - Practice exercises, implement algorithms
+            </div>
+        </div>
+        <div class="timeline-item">
+            <div class="timeline-marker">🌙</div>
+            <div class="timeline-content">
+                <strong>Evening (1 hour):</strong> Review & Projects - Work on portfolio projects
+            </div>
+        </div>
+    </div>
+
+    <!-- Job Preparation Checklist -->
+    <h2>💼 Job Preparation Checklist</h2>
+    <div class="checklist">
+        <div class="checklist-item">
+            <span class="checkbox"></span>
+            <span>Complete 5+ ML projects for portfolio</span>
+        </div>
+        <div class="checklist-item">
+            <span class="checkbox"></span>
+            <span>Master Python, NumPy, Pandas, Scikit-learn</span>
+        </div>
+        <div class="checklist-item">
+            <span class="checkbox"></span>
+            <span>Learn SQL for data querying</span>
+        </div>
+        <div class="checklist-item">
+            <span class="checkbox"></span>
+            <span>Understand Git/GitHub for version control</span>
+        </div>
+        <div class="checklist-item">
+            <span class="checkbox"></span>
+            <span>Deploy at least one model (Flask/FastAPI)</span>
+        </div>
+        <div class="checklist-item">
+            <span class="checkbox"></span>
+            <span>Participate in Kaggle competitions</span>
+        </div>
+        <div class="checklist-item">
+            <span class="checkbox"></span>
+            <span>Create LinkedIn profile with projects</span>
+        </div>
+        <div class="checklist-item">
+            <span class="checkbox"></span>
+            <span>Practice coding interviews (LeetCode/HackerRank)</span>
+        </div>
+    </div>
+
+    <!-- Success Milestones -->
+    <h2>🎯 Success Milestones</h2>
+    <div class="success-box">
+        <strong>After 30 Days:</strong> Python mastery, Basic ML understanding, 2-3 small projects
+    </div>
+    <div class="success-box">
+        <strong>After 60 Days:</strong> 5+ ML algorithms implemented, Kaggle participation, Understanding of model evaluation
+    </div>
+    <div class="success-box">
+        <strong>After 90 Days:</strong> Deep Learning basics, 10+ projects, Job-ready portfolio, Interview preparation complete
+    </div>
+
+    <!-- Important Tips -->
+    <h2>💡 Important Tips for Success</h2>
+    <div class="important-note">
+        <strong>Practice Daily:</strong> Consistency is key. Code for at least 2 hours every day without fail.
+    </div>
+    <div class="important-note">
+        <strong>Build Projects:</strong> Theory is important, but employers want to see what you can build.
+    </div>
+    <div class="important-note">
+        <strong>Join Communities:</strong> Participate in Reddit (r/MachineLearning), Stack Overflow, and Kaggle forums.
+    </div>
+    <div class="important-note">
+        <strong>Document Everything:</strong> Write blog posts about your learning. It helps retention and builds your profile.
+    </div>
+
+    <!-- Quick Reference Commands -->
+    <h2>⚡ Quick Reference Commands</h2>
+    <div class="code-block">
+<span class="code-comment"># Essential pip installations</span>
+pip install numpy pandas matplotlib seaborn scikit-learn
+pip install tensorflow keras jupyter notebook
+pip install xgboost lightgbm catboost
+
+<span class="code-comment"># Start Jupyter Notebook</span>
+jupyter notebook
+
+<span class="code-comment"># Check Python version</span>
+python --version
+
+<span class="code-comment"># Create virtual environment</span>
+python -m venv ml_env
+ml_env\Scripts\activate  <span class="code-comment"># Windows</span>
+source ml_env/bin/activate  <span class="code-comment"># Mac/Linux</span>
+
+<span class="code-comment"># Save requirements</span>
+pip freeze > requirements.txt
+
+<span class="code-comment"># Install from requirements</span>
+pip install -r requirements.txt
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <p><strong>🚀 Start Your ML Journey Today!</strong></p>
+        <p>This roadmap is your complete guide from Python basics to Machine Learning mastery.</p>
+        <p>Remember: The best time to start was yesterday. The next best time is NOW!</p>
+        <p style="margin-top: 20px; font-size: 0.9em;">Created with ❤️ for aspiring ML Engineers | 2024</p>
+    </div>
+
+    <!-- JavaScript for PDF generation -->
+    <script>
+        // Add print functionality
+        function generatePDF() {
+            window.print();
+        }
+
+        // Add keyboard shortcut for printing
+        document.addEventListener('keydown', function(e) {
+            if (e.ctrlKey && e.key === 'p') {
+                e.preventDefault();
+                generatePDF();
+            }
+        });
+
+        // Optional: Auto-generate PDF on load (uncomment if needed)
+        // window.onload = function() {
+        //     setTimeout(function() {
+        //         window.print();
+        //     }, 1000);
+        // };
+    </script>
+</body>
+</html>
